@@ -69,8 +69,8 @@ Seluruh dunia 3D, set panggung, props, tekstur marmer/kayu/grid, dan karakter ko
 
 ### 2. Instalasi Dependensi
 ```bash
-git clone https://github.com/username/2d-in-3d-animation-framework.git
-cd 2d-in-3d-animation-framework
+git clone https://github.com/ancisaltylayty/2d-in-3d-animation-framework.git
+cd 2d-in-3d-animation-agent
 npm install
 ```
 
@@ -106,7 +106,7 @@ npm run render:previews
    ```bash
    npm run render:audio
    ```
-   *Menghasilkan `public/demo_mix.wav` yang ter-normalisasi -15.0 LUFS.*
+   *Menghasilkan `public/saham_mix.wav` yang ter-normalisasi -15.0 LUFS.*
 
 2. **Render Video 3D Penuh:**
    ```bash
